@@ -1,0 +1,11 @@
+---
+layout: default
+title: 모델별 - 데굴 님
+preview: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjL4suAUId4ZZiV9uISx1vpZ5FUIoPmaHKtZyvSeaiHBhKxy7Rq6qitXRaMSOJdhm60WAarlI6q9V5D9ESC_ruCMJQRChaaC4M5j5MO0tZQvo2n9dYF9LNFBHKdKysUC9JLxHEkpdfRko9xN5QbCUJ05-7BNsaIoF5rL76lHAEtTmQM7lAqqJwxPUctqTIi/s1600/000_E69C18DD-9878-403C-97E0-04811FD3FDBE.jpg
+ogthumb: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjL4suAUId4ZZiV9uISx1vpZ5FUIoPmaHKtZyvSeaiHBhKxy7Rq6qitXRaMSOJdhm60WAarlI6q9V5D9ESC_ruCMJQRChaaC4M5j5MO0tZQvo2n9dYF9LNFBHKdKysUC9JLxHEkpdfRko9xN5QbCUJ05-7BNsaIoF5rL76lHAEtTmQM7lAqqJwxPUctqTIi/s1600/000_E69C18DD-9878-403C-97E0-04811FD3FDBE.jpg
+blur : false
+---
+
+{% assign parts = page.path | split:"/" %}
+{% assign name = parts | last | split:"." | first %}
+{% include model_view.html title=name subtitle=" 님" %}

@@ -1,0 +1,11 @@
+---
+layout: default
+title: 모델별 - 앵고 님
+preview: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIpFAdBasIdpuwzSmGwkLHRPIHlf7SCCkTzKexTPJgC2hplckdywIkzuDll4tFbUK6y25OorjfugeE7wC_p1Kn2YmKkayb3ebyfQS-0lkNQ_Pqn9X5IHjvB4lAPY8HFPW8z4BiWCt0ipQhx-rQSRX_2iUNwkQBx-FD_tfOiJ7KDIEUTUluxYkURVhiChAi/s1600/IMG_9256.jpeg
+ogthumb: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIpFAdBasIdpuwzSmGwkLHRPIHlf7SCCkTzKexTPJgC2hplckdywIkzuDll4tFbUK6y25OorjfugeE7wC_p1Kn2YmKkayb3ebyfQS-0lkNQ_Pqn9X5IHjvB4lAPY8HFPW8z4BiWCt0ipQhx-rQSRX_2iUNwkQBx-FD_tfOiJ7KDIEUTUluxYkURVhiChAi/s1600/IMG_9256.jpeg
+blur : false
+---
+
+{% assign parts = page.path | split:"/" %}
+{% assign name = parts | last | split:"." | first %}
+{% include model_view.html title=name subtitle=" 님" %}

@@ -1,0 +1,11 @@
+---
+layout: default
+title: 모델별 - 魚 님
+preview: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUH8l8IPQAg4-n2iEqGGkevbIsdAL6m76eleSoYl-sHbKjM6Eh0gts2i5QkEsecAXHL2jE_ZFXhCpj2ANeGBYbMJxwlb7eQ5el19IGs-62gC3Sgc5zL0fHrM55UOs-KHmU8fjnObeGcUKSyWWMzQojM5lZA9Uf_MlCIFDrSQSJTXBoNrqx9zphSLH3oW41/s1600/1_IMG_5230.PNG
+ogthumb: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUH8l8IPQAg4-n2iEqGGkevbIsdAL6m76eleSoYl-sHbKjM6Eh0gts2i5QkEsecAXHL2jE_ZFXhCpj2ANeGBYbMJxwlb7eQ5el19IGs-62gC3Sgc5zL0fHrM55UOs-KHmU8fjnObeGcUKSyWWMzQojM5lZA9Uf_MlCIFDrSQSJTXBoNrqx9zphSLH3oW41/s1600/1_IMG_5230.PNG
+blur : false
+---
+
+{% assign parts = page.path | split:"/" %}
+{% assign name = parts | last | split:"." | first %}
+{% include model_view.html title=name subtitle=" 님" %}
