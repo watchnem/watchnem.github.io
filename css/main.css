@@ -1097,3 +1097,22 @@ a.site-title {
 .archive-h3 {
     margin: 0;
 }
+/* 썸네일 사진 장수 배지 */
+.preview-link {
+    position: relative;
+    display: block;
+}
+.photo-count {
+    position: absolute;
+    right: 8px;
+    bottom: 16px;
+    padding: 3px 9px;
+    border-radius: 999px; /* 알약 모양 */
+    background: rgba(60, 60, 60, 0.75);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: -0.2px;
+    pointer-events: none;
+}
