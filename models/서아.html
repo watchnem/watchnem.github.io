@@ -1,0 +1,11 @@
+---
+layout: default
+title: 모델별 - 서아 님
+preview: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPpX-E1p4K2PCSPf0TH6tUq2gl2_lysYU7Z-OYDrvykDiiafKmKhm4tVrErVbBk5mVW9bo5rQhgKb-qrLLB9TwgrAh3Jcy5n-DfAce7o_P0ra1teUwDY3C7RryroleK_9VDnrZReKN0KNrYzXpyBzW5yut9QZoxVYm3YknHuHl8qkojZQOemyR60Pfmt2p/s1600/1_SNOW_20261204_213434_022.jpg
+ogthumb: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPpX-E1p4K2PCSPf0TH6tUq2gl2_lysYU7Z-OYDrvykDiiafKmKhm4tVrErVbBk5mVW9bo5rQhgKb-qrLLB9TwgrAh3Jcy5n-DfAce7o_P0ra1teUwDY3C7RryroleK_9VDnrZReKN0KNrYzXpyBzW5yut9QZoxVYm3YknHuHl8qkojZQOemyR60Pfmt2p/s1600/1_SNOW_20261204_213434_022.jpg
+blur : false
+---
+
+{% assign parts = page.path | split:"/" %}
+{% assign name = parts | last | split:"." | first %}
+{% include model_view.html title=name subtitle=" 님" %}

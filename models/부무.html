@@ -1,0 +1,11 @@
+---
+layout: default
+title: 모델별 - 부무 님
+preview: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisDE2y6QO__GjXmMVO3pebtqt0nPJB4ruRrDOVzHqS2K0hyphenhyphenp0GG_i9cLxrZ-t9c2NvLbJ3Ns6eC2MKVdsS-JCwCu15fQO4fCJHeVQalfmO1QYSuboqWfp3gcEs1S_xLWdQSWxQClCQ1juXFCO_R_1NVbbD_n9PH9k11WwHRb3mnnu46y8Pt8jLC6EAcjzq/s1600/DSCF5244.jpg
+ogthumb: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisDE2y6QO__GjXmMVO3pebtqt0nPJB4ruRrDOVzHqS2K0hyphenhyphenp0GG_i9cLxrZ-t9c2NvLbJ3Ns6eC2MKVdsS-JCwCu15fQO4fCJHeVQalfmO1QYSuboqWfp3gcEs1S_xLWdQSWxQClCQ1juXFCO_R_1NVbbD_n9PH9k11WwHRb3mnnu46y8Pt8jLC6EAcjzq/s1600/DSCF5244.jpg
+blur : false
+---
+
+{% assign parts = page.path | split:"/" %}
+{% assign name = parts | last | split:"." | first %}
+{% include model_view.html title=name subtitle=" 님" %}

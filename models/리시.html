@@ -1,0 +1,11 @@
+---
+layout: default
+title: 모델별 - 리시 님
+preview: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIUYJ59h4XDvD1PQOg5uwRqYEWq1jW7kaLThyfahbiDLYazE97lJtvTnhO9ROtIjqzRP7Wz_N0r-Z7eqNRJzs23WORG1ip9copyEhKV4gdfojYNriW4T4XTDnk6VDgbBuJ1WWGRr_CQB6hgKpjPVxUa1GIiXd6tqbjVS4vId_FHwl7kwDryF6p7wmd-MxN/s1600/DSCF5339.jpg
+ogthumb: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIUYJ59h4XDvD1PQOg5uwRqYEWq1jW7kaLThyfahbiDLYazE97lJtvTnhO9ROtIjqzRP7Wz_N0r-Z7eqNRJzs23WORG1ip9copyEhKV4gdfojYNriW4T4XTDnk6VDgbBuJ1WWGRr_CQB6hgKpjPVxUa1GIiXd6tqbjVS4vId_FHwl7kwDryF6p7wmd-MxN/s1600/DSCF5339.jpg
+blur : false
+---
+
+{% assign parts = page.path | split:"/" %}
+{% assign name = parts | last | split:"." | first %}
+{% include model_view.html title=name subtitle=" 님" %}
