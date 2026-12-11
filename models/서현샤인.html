@@ -1,0 +1,11 @@
+---
+layout: default
+title: 모델별 - 서현샤인 님
+preview: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBNUTb97SGDISZWr9SLrZDuF4Ndkby5QyA9WzxLzznaJdSgI7w-8-fUBhXaIy31K4Yz5-ttf7b5Dkx52MKgHJREySMwrUccm3wgeXt0-vOLQEw9-EFTs9YhX0ZgxV6Hcsr9dp1ImnfiTzEGfXdCl_N82YEwt1sPwb154QwsYT5UfeOnF68XFDC96wF483t/s1600/DSCF5122.jpg
+ogthumb: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBNUTb97SGDISZWr9SLrZDuF4Ndkby5QyA9WzxLzznaJdSgI7w-8-fUBhXaIy31K4Yz5-ttf7b5Dkx52MKgHJREySMwrUccm3wgeXt0-vOLQEw9-EFTs9YhX0ZgxV6Hcsr9dp1ImnfiTzEGfXdCl_N82YEwt1sPwb154QwsYT5UfeOnF68XFDC96wF483t/s1600/DSCF5122.jpg
+blur : false
+---
+
+{% assign parts = page.path | split:"/" %}
+{% assign name = parts | last | split:"." | first %}
+{% include model_view.html title=name subtitle=" 님" %}
