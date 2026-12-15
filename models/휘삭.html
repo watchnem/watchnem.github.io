@@ -1,0 +1,11 @@
+---
+layout: default
+title: 모델별 - 휘삭 님
+preview: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlQullLZFp_ZpdOayMe7lEpMhzM6aL4Ctmokm6X0Pd3ARTVyavw8UxnPk2EiJfV990SIESJ4isbVdyOJBxLHvoi6Q_0T-M5g8uXyF9XvwvixM5XLR4HAHNawuqrhkX25JUqurlH4o_M8DI0GhoKylE8BhT5dl_Iy_R9UBoP9isfUmxat2AybGrYAUreAIA/s1600/DSCF5405.jpg
+ogthumb: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlQullLZFp_ZpdOayMe7lEpMhzM6aL4Ctmokm6X0Pd3ARTVyavw8UxnPk2EiJfV990SIESJ4isbVdyOJBxLHvoi6Q_0T-M5g8uXyF9XvwvixM5XLR4HAHNawuqrhkX25JUqurlH4o_M8DI0GhoKylE8BhT5dl_Iy_R9UBoP9isfUmxat2AybGrYAUreAIA/s1600/DSCF5405.jpg
+blur : false
+---
+
+{% assign parts = page.path | split:"/" %}
+{% assign name = parts | last | split:"." | first %}
+{% include model_view.html title=name subtitle=" 님" %}
