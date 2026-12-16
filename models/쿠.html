@@ -1,0 +1,11 @@
+---
+layout: default
+title: 모델별 - 쿠 님
+preview: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjilx9cB9LTlk1aWIzXXqUaJcpyTmIXGvb6TuGC3wkTMwnxK21b468jRX6QSA8jv7KPOpDnTpujNQzn81oYJJlEEHmiKd8rsBx3uPTDMVFHPmMP_N1CMvAdylCBwwNumNWGj3t5LpjCPcWUxgX9cBNSgyXIeOYJ_Qmrhswo4fHbRTzY4bXl5kblK3_zpkL-/s1600/2_MEITU_20261216_171349080.jpg
+ogthumb: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjilx9cB9LTlk1aWIzXXqUaJcpyTmIXGvb6TuGC3wkTMwnxK21b468jRX6QSA8jv7KPOpDnTpujNQzn81oYJJlEEHmiKd8rsBx3uPTDMVFHPmMP_N1CMvAdylCBwwNumNWGj3t5LpjCPcWUxgX9cBNSgyXIeOYJ_Qmrhswo4fHbRTzY4bXl5kblK3_zpkL-/s1600/2_MEITU_20261216_171349080.jpg
+blur : false
+---
+
+{% assign parts = page.path | split:"/" %}
+{% assign name = parts | last | split:"." | first %}
+{% include model_view.html title=name subtitle=" 님" %}

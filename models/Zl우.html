@@ -1,0 +1,11 @@
+---
+layout: default
+title: 모델별 - Zl우 님
+preview: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiT1WXB_mDOWBR2fXkz33tdx_qtgATBGjtdBmAGy6Xl7ukB2hmXAucu1S7JwvfQu6vy6kYhT3Q33s5FiHHrymrJ6K6mqkA-G7ybQ7gcCrApvNBcfhqyNGENzGW4xEpLIl2lQAyKqB4_BuEo14Vy3trwF2t0nOHxWmKOnRV1JvLS0kn9NvJ9Q3sz1Bx4y4Bq/s1600/DSCF5213_%282%29.jpg
+ogthumb: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiT1WXB_mDOWBR2fXkz33tdx_qtgATBGjtdBmAGy6Xl7ukB2hmXAucu1S7JwvfQu6vy6kYhT3Q33s5FiHHrymrJ6K6mqkA-G7ybQ7gcCrApvNBcfhqyNGENzGW4xEpLIl2lQAyKqB4_BuEo14Vy3trwF2t0nOHxWmKOnRV1JvLS0kn9NvJ9Q3sz1Bx4y4Bq/s1600/DSCF5213_%282%29.jpg
+blur : false
+---
+
+{% assign parts = page.path | split:"/" %}
+{% assign name = parts | last | split:"." | first %}
+{% include model_view.html title=name subtitle=" 님" %}

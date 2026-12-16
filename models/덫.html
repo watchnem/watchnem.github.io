@@ -1,0 +1,11 @@
+---
+layout: default
+title: 모델별 - 덫 님
+preview: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6W7YVEjztlRzEFNnCE1n_SCuqnEBlrTHKOblFeRanZVlvedWSt9mPI7IteMHvQSjPM6c91vfLcjg5LYWuMuOVVqx9hVDWRJljKo2p1JRUtix6vZ2mz-P9pB0TlxiH1TBRlIiy0Q-WGeBZjm4bi3DLwuAVl9DvKEXNzoAcniB_dKVx-simneiK762N-p_v/s1600/5_IMG_6735.JPG
+ogthumb: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6W7YVEjztlRzEFNnCE1n_SCuqnEBlrTHKOblFeRanZVlvedWSt9mPI7IteMHvQSjPM6c91vfLcjg5LYWuMuOVVqx9hVDWRJljKo2p1JRUtix6vZ2mz-P9pB0TlxiH1TBRlIiy0Q-WGeBZjm4bi3DLwuAVl9DvKEXNzoAcniB_dKVx-simneiK762N-p_v/s1600/5_IMG_6735.JPG
+blur : false
+---
+
+{% assign parts = page.path | split:"/" %}
+{% assign name = parts | last | split:"." | first %}
+{% include model_view.html title=name subtitle=" 님" %}
