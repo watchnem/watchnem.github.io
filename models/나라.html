@@ -1,0 +1,11 @@
+---
+layout: default
+title: 모델별 - 나라 님
+preview: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUoO0Ug52V-aqX1ZF22c3PaETMoS1XZjMAyDs7VVhFjLBnHVC28SZBt1zdSu4_qgwvDnNTaKWlTUrluB2vBKgc2xPy_jQspxV8XhIUzGGO4hWphAlJwXNfuVpS0KxPS1uTM_e7M6UuDDt__7tpqA1RzbDf3Wp59FtaGOeGQG2Ka3mZ0ljq5Wab3zWh-BlJ/s1600/IMG_4050.JPG
+ogthumb: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUoO0Ug52V-aqX1ZF22c3PaETMoS1XZjMAyDs7VVhFjLBnHVC28SZBt1zdSu4_qgwvDnNTaKWlTUrluB2vBKgc2xPy_jQspxV8XhIUzGGO4hWphAlJwXNfuVpS0KxPS1uTM_e7M6UuDDt__7tpqA1RzbDf3Wp59FtaGOeGQG2Ka3mZ0ljq5Wab3zWh-BlJ/s1600/IMG_4050.JPG
+blur : false
+---
+
+{% assign parts = page.path | split:"/" %}
+{% assign name = parts | last | split:"." | first %}
+{% include model_view.html title=name subtitle=" 님" %}
