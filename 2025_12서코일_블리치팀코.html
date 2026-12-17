@@ -92,7 +92,7 @@ include_posts:
   <div class="column column-50">
     <div class="preview-panel">
       <a href="{{ post.url | prepend: site.baseurl }}" style="position: relative;">
-        <img src="{{ post.preview }}">
+        <img src="{% include low_quality_url.html url=post.preview %}">
       </a>
       <div class="post-title">
         {{ post.title | remove: "2025-12-21 서코 일 - 블리치" }}

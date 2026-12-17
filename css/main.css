@@ -1116,3 +1116,31 @@ a.site-title {
     letter-spacing: -0.2px;
     pointer-events: none;
 }
+
+.image-quality-control { display: inline-flex; align-items: center; flex-wrap: wrap; gap: .4rem; min-height: 44px; margin: 0 0 1rem; cursor: pointer; font-size: .85rem; line-height: 1.4; }
+.image-quality-control input, .image-quality-icon input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.image-quality-state { font-weight: 700; color: var(--middle); }
+.image-quality-action { border: 1px solid currentColor; border-radius: 1rem; padding: .2rem .65rem; }
+.image-quality-control:focus-within .image-quality-action, .image-quality-icon:focus-within { outline: 2px solid currentColor; outline-offset: 3px; }
+.image-quality-icon { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; cursor: pointer; color: var(--middle); margin: 0; }
+.image-quality-icon svg { width: 21px; height: 21px; }
+.image-quality-icon .quality-high { display: none; }
+.image-quality-icon input:checked ~ .quality-low { display: none; }
+.image-quality-icon input:checked ~ .quality-high { display: block; }
+@media (max-width: 600px) { .image-quality-control { font-size: .8rem; } }
+
+/* Align footer icons while keeping a comfortable touch target. */
+.site-footer { align-items: center; gap: 0; }
+.site-footer > a, .site-footer > .theme_changer { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin: 0; }
+.site-footer .image-quality-icon svg { width: 16px; height: 16px; }
+
+/* The quality selector sits at the right edge below the title without covering it. */
+.post-header .image-quality-control { display: flex; justify-content: flex-end; gap: .55rem; margin: 0 0 1rem; min-height: 44px; }
+.image-quality-heading { color: var(--middle); font-weight: 700; }
+.image-quality-options { display: inline-flex; border: 1px solid var(--middle); border-radius: 1rem; overflow: hidden; }
+.image-quality-options button { appearance: none; border: 0; border-radius: 0; margin: 0; padding: .35rem .7rem; height: auto; min-height: 36px; line-height: 1.2; font-size: .8rem; color: var(--middle); background: transparent; cursor: pointer; }
+.image-quality-options button[aria-pressed="true"] { background: var(--middle); color: var(--main); font-weight: 700; }
+.image-quality-options button:focus-visible { outline: 2px solid currentColor; outline-offset: -3px; }
+
+/* Restore the title selector by removing this rule. */
+.post-header .image-quality-control { display: none; }

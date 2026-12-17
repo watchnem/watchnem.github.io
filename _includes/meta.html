@@ -65,9 +65,9 @@
 <meta property="og:description" content="@watch_nn">
 {% endif %}
 {% if page.ogthumb %}
-    <meta property="og:image" content="{{ page.ogthumb }}">
+    <meta property="og:image" content="{% include low_quality_url.html url=page.ogthumb %}">
 {% else %}
-    <meta property="og:image" content="{{ ogimg }}">
+    <meta property="og:image" content="{% include low_quality_url.html url=ogimg %}">
 {% endif %}
 <meta property="og:url" content="{{ page.url | prepend: site.url }}">
 <meta property="og:type" content="website">
@@ -87,11 +87,11 @@
     <meta property="twitter:description" content="@watch_nn">
 {% endif %}
 {% if page.ogthumb %}
-    <meta name="twitter:image" content="{{ page.ogthumb }}">
-    <meta name="twitter:image:alt" content="{{ page.ogthumb }}">
+    <meta name="twitter:image" content="{% include low_quality_url.html url=page.ogthumb %}">
+    <meta name="twitter:image:alt" content="{% include low_quality_url.html url=page.ogthumb %}">
 {% else %}
-    <meta name="twitter:image" content="{{ ogimg }}">
-    <meta name="twitter:image:alt" content="{{ ogimg }}">
+    <meta name="twitter:image" content="{% include low_quality_url.html url=ogimg %}">
+    <meta name="twitter:image:alt" content="{% include low_quality_url.html url=ogimg %}">
 {% endif %}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:url" content="{{ page.url | prepend: site.url }}">

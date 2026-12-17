@@ -1,0 +1,7 @@
+{%- assign low_url = include.url -%}
+{%- if low_url contains 'blogger.googleusercontent.com/img/a/' -%}
+  {%- assign low_url = low_url | split: '=' | first | append: '=s1600' -%}
+{%- elsif low_url contains 'blogger.googleusercontent.com/img/b/' -%}
+  {%- assign low_url = low_url | replace: '/s0/', '/s1600/' | replace: '=s0', '=s1600' -%}
+{%- endif -%}
+{{- low_url -}}

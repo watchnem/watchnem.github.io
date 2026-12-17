@@ -113,7 +113,7 @@ render_with_liquid: true
   <div class="column column-50">
     <div class="preview-panel {% if blur %}blur{% endif %}">
       <a href="{{ nickname }}">
-        <img src="{{ final_preview }}">
+        <img src="{% include low_quality_url.html url=final_preview %}">
       </a>
       <div class="post-title">{{ nickname }} 님 ({{ count }})</div>
     </div>
@@ -148,7 +148,7 @@ render_with_liquid: true
   <div class="column column-50">
     <div class="preview-panel {% if blur %}blur{% endif %}">
       <a href="{{ nickname }}">
-        <img src="{{ final_preview }}">
+        <img src="{% include low_quality_url.html url=final_preview %}">
       </a>
       <div class="post-title">{{ nickname }} 님 ({{ count }})</div>
     </div>
