@@ -1,0 +1,11 @@
+---
+layout: default
+title: 모델별 - Ziki 님
+preview: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZChSm1kG_fL_TSspWoe5G961XvZ4VsFneTiwToE0AU7NbXWD2Jcse80LLNa3P1YPfzJYHkqIjIflKq0TxXZo6b8qz4xLDTNcfYUUuf9k8-JXT1DPkUrMluBS_KP646KSKAR1eWkc2Du8L7HG1DodzUhaCTuxNbfXtcRxBdI24F5a9Kkj-UjzSCNOujUOP/s1600/1000184231.png
+ogthumb: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZChSm1kG_fL_TSspWoe5G961XvZ4VsFneTiwToE0AU7NbXWD2Jcse80LLNa3P1YPfzJYHkqIjIflKq0TxXZo6b8qz4xLDTNcfYUUuf9k8-JXT1DPkUrMluBS_KP646KSKAR1eWkc2Du8L7HG1DodzUhaCTuxNbfXtcRxBdI24F5a9Kkj-UjzSCNOujUOP/s1600/1000184231.png
+blur : false
+---
+
+{% assign parts = page.path | split:"/" %}
+{% assign name = parts | last | split:"." | first %}
+{% include model_view.html title=name subtitle=" 님" %}
