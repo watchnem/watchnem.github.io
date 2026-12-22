@@ -1,0 +1,11 @@
+---
+layout: default
+title: 모델별 - 루안 님
+preview: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXSpokusrQKvv9Ph1hUAHm6N1jCBy3BPVe4_sokTyC7Yr-8YjhyhrhfcEjEcoBCklB137aj-BtU6NX8FZHB0OM9XjT-PYqiq2QCwLBhe0sGq-4eoShkrmfVARKwYUgBDK5bj6zk-tVy6Sh3OIAFgwlOpZcCKesIXrH6naGNfGIhZITJs_h98ERdabD50F2/s1600/1_1000003566.jpg
+ogthumb: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXSpokusrQKvv9Ph1hUAHm6N1jCBy3BPVe4_sokTyC7Yr-8YjhyhrhfcEjEcoBCklB137aj-BtU6NX8FZHB0OM9XjT-PYqiq2QCwLBhe0sGq-4eoShkrmfVARKwYUgBDK5bj6zk-tVy6Sh3OIAFgwlOpZcCKesIXrH6naGNfGIhZITJs_h98ERdabD50F2/s1600/1_1000003566.jpg
+blur : false
+---
+
+{% assign parts = page.path | split:"/" %}
+{% assign name = parts | last | split:"." | first %}
+{% include model_view.html title=name subtitle=" 님" %}

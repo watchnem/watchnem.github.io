@@ -1,0 +1,11 @@
+---
+layout: default
+title: 모델별 - 한백아 님
+preview: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgPJx9xCCFp16C1qPLDibUk0fxrjxdgmCBGJ532oxHJCP4-Tcd41GVj2fwNudxzrw-FXyKxgWoaGuFPaZDnbHK-sQHfSv8Ee2C3pRi_8ZV0WwyjT_Pi0_N2Du21PXxQle6h5bidwtfMZFGCIigCsz23gDBzRy1LwRfbpuZYrDyM0BJW64eD68onH5O2HL7/s1600/_1000116915.jpg
+ogthumb: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgPJx9xCCFp16C1qPLDibUk0fxrjxdgmCBGJ532oxHJCP4-Tcd41GVj2fwNudxzrw-FXyKxgWoaGuFPaZDnbHK-sQHfSv8Ee2C3pRi_8ZV0WwyjT_Pi0_N2Du21PXxQle6h5bidwtfMZFGCIigCsz23gDBzRy1LwRfbpuZYrDyM0BJW64eD68onH5O2HL7/s1600/_1000116915.jpg
+blur : false
+---
+
+{% assign parts = page.path | split:"/" %}
+{% assign name = parts | last | split:"." | first %}
+{% include model_view.html title=name subtitle=" 님" %}
